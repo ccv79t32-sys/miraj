@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.miraj_u4wo.twa",
+        "sha256_cert_fingerprints": ["BD:5E:DF:50:AF:3B:3C:99:14:6C:A7:FA:28:40:F7:6C:AA:EB:21:0E:85:FC:EB:38:B4:88:65:6B:E2:D4:22:E9"]
+      }
+    }]
