@@ -7,24 +7,44 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      injectRegister: 'auto',
       includeAssets: ['icon-192.png', 'icon-512.png'],
       manifest: {
         name: 'مِعراج',
         short_name: 'مِعراج',
-        description: 'رفيقك الرمضاني',
+        description: 'رفيقك الإيماني والرمضاني لتنظيم العبادات والختمة وبناء العادات',
+        theme_color: '#0F766E',
+        background_color: '#F8FAFC',
+        display: 'standalone',
+        orientation: 'portrait',
         dir: 'rtl',
         lang: 'ar',
-        display: 'standalone',
         start_url: '/',
-        background_color: '#F8FAFC',
-        theme_color: '#0F766E',
+        scope: '/',
         icons: [
-          { src: '/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-          { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+          {
+            src: 'https://netlify.app',
+            sizes: '192x192',
+            type: 'image/png',
+            purpose: 'any'
+          },
+          {
+            src: 'https://netlify.app',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any'
+          },
+          {
+            src: 'https://netlify.app',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable'
+          }
         ]
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,png,svg,woff2}'] }
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,png,svg,woff2}']
+      }
     })
   ]
 })
